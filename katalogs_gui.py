@@ -3,6 +3,15 @@
 import tkinter as tk  # Importē Tkinter bibliotēku grafiskā interfeisa (GUI) izveidei
 from tkinter import messagebox  # Importē ziņojumu lodziņu moduli no Tkinter
 
+# Vienota krāsu palete
+FONS = "#1e1e2e"          # Galvenais loga un etiķešu fons
+LAUKA_FONS = "#2a2a3c"    # Ievades lauku un saraksta fons
+TEKSTS = "#f5f5f5"        # Galvenā teksta krāsa
+POGAS_FONS = "#4a6cf7"    # Pogas fons
+POGAS_TEKSTS = "#ffffff"  # Pogas teksta krāsa
+POGAS_AKTIVA = "#3856d6"  # Pogas krāsa uzspiežot
+IEZIME_FONS = "#4a6cf7"   # Izvēlētās rindas fons sarakstā
+
 # Definē sākotnējo datu sarakstu (katalogu), kurā glabājas vārdnīcas (dictionaries) ar filmu un spēļu datiem
 katalogs = [
     {"nosaukums": "Interstellar", "tips": "Filma", "zanrs": "Sci-Fi", "vertejums": 9, "statuss": "Pabeigts"},
@@ -17,7 +26,7 @@ def atjaunot_sarakstu():
     saraksta_logs.delete(0, tk.END)  # Iztīra visu esošo saraksta lodziņa saturu no sākuma līdz beigām
     for ieraksts in katalogs:  # Cikls, kas iet cauri katram elementam (ierakstam) katalogā
         # Izveido formatētu teksta rīku no ieraksta nosaukuma, tipa un vērtējuma
-        tekstas = f"{ieraksts['nosaukums']} ({ieraksts['tips']}) - {ieraksts['vertejums']}/10"
+        teksts = f"{ieraksts['nosaukums']} ({ieraksts['tips']}) - {ieraksts['vertejums']}/10"
         saraksta_logs.insert(tk.END, teksts)  # Ievieto izveidoto tekstu saraksta lodziņa beigās
 
 # Funkcija, kas nolasa datus no ievades laukiem un pievieno jaunu ierakstu katalogam
@@ -49,9 +58,10 @@ def pievienot_ierakstu():
 logs = tk.Tk()
 logs.title("Filmu un spēļu katalogs v0.1")  # Uzstāda logam virsrakstu
 logs.geometry("450x500")  # Uzstāda loga izmērus (platums x augstums)
+logs.configure(bg=FONS)  # Uzstāda galvenā loga fona krāsu
 
 # Izveido un novieto virsraksta uzrakstu logā
-tk.Label(logs, text="Mans katalogs").pack()
+tk.Label(logs, text="Mans katalogs", bg=FONS, fg=TEKSTS).pack()
 
 # Izveido saraksta lodziņu (Listbox), kurā attēlosies ieraksti
 saraksta_logs = tk.Listbox(logs, width=55, height=10)
