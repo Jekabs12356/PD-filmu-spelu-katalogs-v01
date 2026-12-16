@@ -18,8 +18,11 @@ katalogs = [
     {"nosaukums": "The Witcher 3", "tips": "Spēle", "zanrs": "RPG", "vertejums": 10, "statuss": "Pabeigts"},
     {"nosaukums": "Dune: Part Two", "tips": "Filma", "zanrs": "Sci-Fi", "vertejums": 0, "statuss": "Plānots"},
     {"nosaukums": "Minecraft", "tips": "Spēle", "zanrs": "Sandbox", "vertejums": 8, "statuss": "Pabeigts"},
-    {"nosaukums": "Cyberpunk 2077", "tips": "Spēle", "zanrs": "RPG", "vertejums": 9, "statuss": "Pabeigts"} # Jauns pievienotais ieraksts katalogam
+    {"nosaukums": "Cyberpunk 2077", "tips": "Spēle", "zanrs": "RPG", "vertejums": 9, "statuss": "Pabeigts"},
+    {"nosaukums": "Inception", "tips": "Filma", "zanrs": "Sci-Fi", "vertejums": 10, "statuss": "Pabeigts"},#pievienoju filmu Inception
+    {"nosaukums": "Baldur's Gate 3", "tips": "Spēle", "zanrs": "RPG", "vertejums": 10, "statuss": "Pabeigts"}#pievienoju spēli Baldur's Gate 3
 ]
+
 
 # Funkcija, kas atjaunina saraksta loga saturu, ņemot datus no "katalogs" saraksta
 def atjaunot_sarakstu():
